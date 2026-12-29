@@ -1,12 +1,14 @@
 # El 13è més car va acabar 3r
 
+**▶ Obre la visualització: <https://miquelramo.github.io/laliga-miracles/>**
+
 El Girona i els altres miracles de LaLiga: una història interactiva sobre 14 temporades de Primera divisió masculina, de 2012-13 a 2025-26. Comença amb el Girona
 2023-24, que va acabar tercer amb la tretzena plantilla més valuosa, i pregunta si allò va ser un miracle. Al final hi ha un
 explorador lliure amb els 280 equips i temporades.
 
 Pràctica final de l'assignatura de Visualització de dades (UOC).
 
-## Com s'obre
+## Com s'obre en local
 
 No cal instal·lar res ni tenir connexió.
 
