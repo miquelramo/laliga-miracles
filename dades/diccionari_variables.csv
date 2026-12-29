@@ -1,0 +1,20 @@
+﻿taula,variable,descripcio,tipus,rol,origen
+partits,temporada,Temporada de LaLiga (de 2012-13 a 2025-26),temporal,dimensió,football-data
+partits,data,Data del partit,temporal,dimensió,football-data
+partits,local,Equip que juga a casa,categòrica,dimensió,football-data
+partits,visitant,Equip que juga fora,categòrica,dimensió,football-data
+partits,gols_local,Gols de l'equip local al final del partit,quantitativa,fet,football-data
+partits,gols_visitant,Gols de l'equip visitant al final del partit,quantitativa,fet,football-data
+partits,resultat,"Resultat final: L (guanya el local), E (empat), V (guanya el visitant)",categòrica,fet,football-data
+partits,prob_local,"Probabilitat de victòria local segons les quotes, sense el marge de la casa d'apostes",quantitativa,fet,calculada
+partits,prob_empat,"Probabilitat d'empat segons les quotes, sense el marge",quantitativa,fet,calculada
+partits,prob_visitant,"Probabilitat de victòria visitant segons les quotes, sense el marge",quantitativa,fet,calculada
+partits,sorpresa,Índex de sorpresa del resultat en bits (-log2 de la probabilitat que les quotes donaven al resultat que es va produir): 1 = resultat amb un 50 % de probabilitat,quantitativa,fet,calculada
+equip_temporada,temporada,Temporada de LaLiga,temporal,dimensió,football-data
+equip_temporada,equip,Nom del club (en català),categòrica,dimensió,football-data
+equip_temporada,valor_plantilla_meur,"Suma de l'última valoració de mercat abans de l'1 de juliol dels jugadors que van jugar almenys un partit de Lliga amb el club, en milions d'euros (buit per a Atlètic i Vila-real 2014-15: Transfermarkt no en té la plantilla completa)",quantitativa,fet,calculada
+equip_temporada,rang_valor,Posició del club per valor de plantilla dins de la temporada (1 = el més car),quantitativa,dimensió,calculada
+equip_temporada,punts,"Punts a la Lliga (3 per victòria, 1 per empat)",quantitativa,fet,calculada
+equip_temporada,posicio,"Posició final oficial a la classificació (última jornada, amb els desempats de la Lliga)",quantitativa,dimensió,Transfermarkt
+equip_temporada,punts_esperats,Punts que s'esperaven segons les quotes de cada partit (3 × prob. victòria + prob. empat),quantitativa,fet,calculada
+equip_temporada,diferencia_punts,Punts reals menys punts esperats: positiu = va rendir per sobre del que s'esperava,quantitativa,fet,calculada

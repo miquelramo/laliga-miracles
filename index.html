@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El 13è més car va acabar 3r</title>
+<meta name="description" content="Història interactiva amb dades sobre els equips de LaLiga que fan més punts dels que s'esperaven, i per què gairebé mai duren.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23171c55'/%3E%3Cpath d='M16 4 28 16 16 28 4 16z' fill='%23ffc53d'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/estils.css">
+<script defer src="js/vendor/d3.v7.min.js"></script>
+<script defer src="js/dades.js"></script>
+<script defer src="js/escenari.js"></script>
+<script defer src="js/scroll.js"></script>
+<script defer src="js/prediccio.js"></script>
+<!-- Les escenes van aquí, abans de main.js: js/escenes/<id>.js (i js/simulacio.js, js/explorador.js) -->
+<script defer src="js/escenes/comu.js"></script>
+<script defer src="js/escenes/girona.js"></script>
+<script defer src="js/escenes/plantilla.js"></script>
+<script defer src="js/escenes/favorit.js"></script>
+<script defer src="js/escenes/sorpreses.js"></script>
+<script defer src="js/simulacio.js"></script>
+<script defer src="js/escenes/canvis.js"></script>
+<script defer src="js/escenes/miracles.js"></script>
+<script defer src="js/escenes/seguent.js"></script>
+<script defer src="js/estat.js"></script>
+<script defer src="js/explorador.js"></script>
+<script defer src="js/main.js"></script>
+</head>
+<body>
+<a class="salta" href="#relat">Salta al relat</a>
+
+<header class="portada">
+  <h1>El 13è més car va acabar 3r</h1>
+  <p class="secundari">Girona, temporada 2023-24. El 13è valor de mercat de plantilla de Primera i, al final, la tercera plaça.</p>
+  <div class="duel">
+    <p><strong class="protagonista">81</strong> punts que va fer</p>
+    <p><strong>59,9</strong> punts que s'esperaven</p>
+  </div>
+  <p>Catorze temporades de LaLiga per entendre d'on surten els miracles i per què gairebé mai duren.</p>
+  <p class="enllacos"><a href="#relat">Comença la història</a> <a href="#explorador">Ves a l'explorador</a></p>
+</header>
+
+<main id="relat" tabindex="-1">
+
+<noscript><p class="avis-js">Els gràfics i l'explorador necessiten JavaScript. El relat es pot llegir igualment.</p></noscript>
+
+<section data-escena="girona" aria-labelledby="h-girona">
+  <h2 id="h-girona">El Girona, partit a partit</h2>
+  <p class="llegenda">Com es llegeix: La línia contínua són els punts que sumava el Girona. La discontínua, els que s'esperaven segons les quotes de cada partit. Com més separades, més supera l'expectativa.</p>
+  <div class="tram">
+    <div class="pas"><h3>Set partits, 19 punts.</h3><p>Se n'esperaven menys de deu.</p></div>
+    <div class="pas"><h3>48 punts a mig camí.</h3><p>Després de 19 partits, el Girona ja en portava gairebé 20 més dels esperats.</p></div>
+    <div class="pas"><h3>El Bernabéu l'atura.</h3><p>Perd 4 a 0 el 10 de febrer. La diferència deixa de créixer, però no desapareix.</p></div>
+    <div class="pas"><h3>81 punts i tercera plaça.</h3><p>Són 21,1 punts més dels esperats, la diferència més gran de les 14 temporades.</p></div>
+  </div>
+  <p class="nota">Nota: «Esperats» vol dir la mitjana de punts que donaven les probabilitats de les cases d'apostes abans de cada partit. Les fem servir com a termòmetre de l'expectativa, no com a consell.</p>
+</section>
+
+<section data-escena="plantilla" aria-labelledby="h-plantilla">
+  <h2 id="h-plantilla">El que val una plantilla</h2>
+  <p class="llegenda">Com es llegeix: Cada punt és un equip en una temporada. Cap a la dreta, plantilla més valuosa; cap amunt, més punts. Cada salt de l'eix horitzontal multiplica el valor.</p>
+  <div class="tram">
+    <div class="pas"><h3>La Lliga 2023-24, ordenada per valor.</h3><p>El Reial Madrid valia 999 milions d'euros; el Girona, 124.</p></div>
+    <div class="pas"><h3>Dues expectatives diferents.</h3><p>Per valor, el Girona era el 13è. Per punts esperats partit a partit, el 6è: les quotes es van anar adaptant al que veien. Va acabar 3r.</p></div>
+    <div class="pas"><h3>Catorze temporades.</h3><p>Les plantilles més valuoses acostumen a fer més punts. La relació és forta (correlació de <span data-xifra="correlacio">0,75</span>), però queda molt espai per sobre i per sota.</p></div>
+  </div>
+  <div class="prediccio" data-min="0" data-max="14" data-unitat="de 14" data-real="campio_mes_car">
+    <p class="pregunta">De 14 lligues, quantes en va guanyar l'equip amb la plantilla més valuosa?</p>
+    <p class="resposta"><strong>6 de 14.</strong> Més de la meitat dels campions no tenien la plantilla més valuosa.</p>
+  </div>
+  <div class="tram">
+    <div class="pas"><h3>Els 14 campions.</h3><p>Cap no era fora dels tres primers per valor. Guanyar la Lliga sense una gran plantilla no ha passat en aquest període.</p></div>
+  </div>
+  <p class="nota">Nota: El valor de mercat és una estimació de Transfermarkt del que costaria fitxar els jugadors. No és el pressupost del club, ni els salaris, ni el que va gastar. Sumem els jugadors que van arribar a jugar aquella temporada, amb la seva última valoració abans de l'1 de juliol.</p>
+  <p class="nota">El 2014-15 falten els valors de l'Atlètic i del Vila-real: el rang d'aquell any es calcula amb 18 equips.</p>
+</section>
+
+<section data-escena="favorit" aria-labelledby="h-favorit">
+  <h2 id="h-favorit">Una tarda no és una temporada</h2>
+  <p class="llegenda">Com es llegeix: Cada barra agrupa partits segons la probabilitat que tenia el favorit. L'alçada és el percentatge que va guanyar de debò. La marca indica l'interval de probabilitat que li donaven. A l'últim pas, la línia mostra el mateix percentatge per temporada.</p>
+  <div class="prediccio" data-min="0" data-max="100" data-unitat="de 100" data-real="favorit_global">
+    <p class="pregunta">De cada 100 partits amb favorit, quants en guanya?</p>
+    <p class="resposta"><strong>56.</strong> En gairebé la meitat dels partits, el favorit no guanya: empata o perd.</p>
+  </div>
+  <div class="tram">
+    <div class="pas"><h3>El favorit guanya poc més de la meitat.</h3><p>I les quotes ja ho saben: quan li donen entre un 50 i un 60 %, guanya el 54 %.</p></div>
+    <div class="pas"><h3>Ni els grans favorits són segurs.</h3><p>Amb més d'un 80 % de probabilitat, van deixar escapar la victòria 28 vegades de 245.</p></div>
+    <div class="pas"><h3>Gairebé no ha canviat.</h3><p>El percentatge ha anat del 51 % (2018-19) al 61 % (2016-17), sense una tendència clara.</p></div>
+  </div>
+  <p class="nota">Nota: No comptem els partits sense favorit clar, amb menys de 5 punts de diferència entre els dos equips.</p>
+</section>
+
+<section data-escena="sorpreses" aria-labelledby="h-sorpreses">
+  <h2 id="h-sorpreses">Les grans sorpreses</h2>
+  <p class="llegenda">Com es llegeix: Cada punt és un dels 5.320 partits. Com més amunt, menys probable era el resultat.</p>
+  <div class="tram">
+    <div class="pas"><h3>Barça 1, Alavés 2.</h3><p>El 10 de setembre de 2016, l'Alavés guanya al Camp Nou. Les quotes li donaven un 2,9 %.</p></div>
+    <div class="pas"><h3>Per sorprendre cal un gran favorit.</h3><p>En 9 dels 10 resultats més inesperats, el Barça o el Madrid perden a casa.</p></div>
+    <div class="pas"><h3>Busca el teu equip.</h3><p>Ressalta els partits d'un club i mira on cauen.</p></div>
+  </div>
+</section>
+
+<section data-escena="canvis" aria-labelledby="h-canvis">
+  <h2 id="h-canvis">Què ha canviat en 14 anys</h2>
+  <p class="llegenda">Com es llegeix: Un gràfic mostra quantes vegades valen més les tres plantilles més cares que una plantilla mitjana. L'altre, els punts per partit dels equips a casa i a fora.</p>
+  <div class="tram">
+    <div class="pas"><h3>La distància va baixar i ha tornat.</h3><p>Les tres plantilles més cares valien 7,1 vegades la mediana el 2012-13, 4,5 el 2020-21 i 7,5 el 2025-26.</p></div>
+    <div class="pas"><h3>A casa es fan més punts.</h3><p>En totes 14 temporades, els locals fan més punts que els visitants.</p></div>
+    <div class="pas"><h3>L'any sense públic.</h3><p>El 2020-21 l'avantatge de jugar a casa va ser el més petit. Coincideix amb els estadis buits, però la pandèmia va canviar més coses: calendari, descans i plantilles. No podem dir que el públic en sigui la causa.</p></div>
+  </div>
+  <p class="nota">Nota: Falta el valor de plantilla de l'Atlètic i del Vila-real del 2014-15. Per això aquell punt és buit: la dada és incompleta.</p>
+</section>
+
+<section data-escena="miracles" aria-labelledby="h-miracles">
+  <h2 id="h-miracles">Quants ho farien per atzar?</h2>
+  <p class="llegenda">Com es llegeix: Cada punt és un equip en una temporada: 280 en total. A la dreta, els que van fer més punts dels esperats; a l'esquerra, els que en van fer menys.</p>
+  <div class="tram">
+    <div class="pas"><h3>El Girona, sol a l'extrem.</h3><p>Cap altre equip no arriba a +20. En total, 21 equips van superar l'expectativa en 10 punts o més.</p></div>
+    <div class="pas"><h3>I si tot fos atzar?</h3><p>Hem jugat de nou les 14 temporades 4.000 vegades, sortejant cada partit amb les seves probabilitats.</p></div>
+  </div>
+  <div class="prediccio" data-min="0" data-max="100" data-unitat="%" data-real="prob_algun">
+    <p class="pregunta">En 14 temporades sortejades així, quina probabilitat hi ha que algun equip arribi a +21?</p>
+    <p class="resposta"><strong><span data-xifra="prob_algun">48</span> %.</strong> Gairebé una de cada dues vegades. Que sigui precisament aquell Girona, només un 0,4 %.</p>
+  </div>
+  <div class="tram">
+    <div class="pas">
+      <h3>L'atzar en faria una quantitat semblant.</h3>
+      <p>En una simulació típica, 25 equips superen l'expectativa en 10 punts o més, gairebé sempre entre 17 i 33. A la realitat, 21.</p>
+      <!-- L'escena «miracles» treu l'atribut hidden i connecta el botó -->
+      <div id="simulacio" hidden>
+        <button type="button" id="simula">Simula 14 temporades més</button>
+        <p class="nota">Cada clic és un exemple nou, no canvia les xifres del text.</p>
+      </div>
+    </div>
+  </div>
+  <p class="nota">Nota: Això no demostra que el Girona només tingués sort. Diu que les diferències que veiem són de la mida que l'atzar ja produiria. La simulació suposa que cada partit és independent i que les quotes encerten bé les probabilitats. L'escena següent mostra que això no es compleix del tot.</p>
+</section>
+
+<section data-escena="seguent" aria-labelledby="h-seguent">
+  <h2 id="h-seguent">I l'any següent?</h2>
+  <p class="llegenda">Com es llegeix: Cada línia és un equip que va superar l'expectativa en 10 punts o més. A l'esquerra, aquell any; a la dreta, el següent. Els rombes són els miracles: clubs que no eren entre els sis més valuosos. A l'últim pas, els casos reals es comparen amb la simulació.</p>
+  <div class="tram">
+    <div class="pas"><h3>Tots 19 baixen.</h3><p>De mitjana, passen de 72,5 punts a 59,0.</p></div>
+    <div class="pas"><h3>L'expectativa gairebé no es mou.</h3><p>De 59,5 a 58,8 de mitjana. El que baixa són els punts.</p></div>
+    <div class="pas"><h3>El Girona, de 81 a 41.</h3><p>El 2024-25 en va fer 11,3 menys dels esperats.</p></div>
+    <div class="pas">
+      <h3>Vuit miracles, i un cas dubtós.</h3>
+      <p>En diem miracle quan el club, a més, no era entre els sis més valuosos. Obre'n un a l'explorador:</p>
+      <!-- js/explorador.js en fa enllaços -->
+      <ul class="llista-casos">
+        <li><span data-t="2012-13" data-club="Reial Societat">Reial Societat 2012-13</span></li>
+        <li><span data-t="2013-14" data-club="Athletic Club">Athletic Club 2013-14</span></li>
+        <li><span data-t="2013-14" data-club="Llevant">Llevant 2013-14</span></li>
+        <li><span data-t="2016-17" data-club="RCD Espanyol">RCD Espanyol 2016-17</span></li>
+        <li><span data-t="2016-17" data-club="Alavés">Alavés 2016-17</span></li>
+        <li><span data-t="2017-18" data-club="Betis">Betis 2017-18</span></li>
+        <li><span data-t="2019-20" data-club="Granada">Granada 2019-20</span></li>
+        <li><span data-t="2023-24" data-club="Girona FC">Girona 2023-24</span></li>
+      </ul>
+      <p>El Sevilla 2014-15 hi podria entrar, però falten dades per saber quin lloc ocupava per valor.</p>
+    </div>
+    <div class="pas"><h3>Menys miracles dels que esperaríem.</h3><p>Amb la mateixa simulació n'esperaríem uns 17, gairebé sempre entre 11 i 25, i n'hi ha 8. Amb els sis clubs més valuosos de cada any passa al revés: n'esperaríem 7 i n'hi ha 13. Potser les quotes esperaven una mica massa dels modestos i una mica poc dels grans.</p></div>
+  </div>
+  <p class="nota">Nota: Quan triem els casos més extrems, el més normal és que l'any següent siguin menys extrems. En estadística se'n diu regressió a la mitjana, i no vol dir que l'equip empitjorés. Dos equips del 2025-26 encara no tenen any següent.</p>
+</section>
+
+<section id="explorador" aria-labelledby="h-explorador">
+  <h2 id="h-explorador">Ara tu</h2>
+  <p>Tria una temporada i un club. Comencem per l'Espanyol 2019-20, l'altra cara del Girona: 17,8 punts menys dels esperats.</p>
+  <!-- js/explorador.js omple aquest contenidor i fa servir els avisos -->
+  <div id="explorador-app"></div>
+  <template id="avis-no-hi-era">Aquell any, {club} no jugava a Primera. Et mostrem l'Espanyol 2019-20.</template>
+  <template id="avis-canvi-temporada">Aquell any, {club} no jugava a Primera. Et mostrem {altre}, el que més va superar l'expectativa.</template>
+  <template id="avis-no-trobat">No hem trobat aquesta combinació. Et mostrem l'Espanyol 2019-20.</template>
+  <template id="avis-sense-valor">Sense valor de plantilla: Transfermarkt no en té les dades completes.</template>
+</section>
+
+<section id="metode" aria-labelledby="h-metode">
+  <h2 id="h-metode">Com ho hem fet</h2>
+  <p><strong>D'on surten les dades.</strong> Resultats i quotes de <a href="https://www.football-data.co.uk/">football-data.co.uk</a>; valors de mercat del projecte <a href="https://github.com/dcaribou/transfermarkt-datasets">Transfermarkt Datasets</a>, amb dades fins al juliol de 2026. Són 5.320 partits de 14 temporades, unides per temporada, equip local i visitant.</p>
+  <p>Les taules d'aquest web: <a href="dades/partits.csv">partits</a>, <a href="dades/equip_temporada.csv">equips per temporada</a> i <a href="dades/diccionari_variables.csv">diccionari de variables</a> (CSV).</p>
+  <p><strong>Què vol dir «esperats».</strong> Convertim les quotes en probabilitats, traient el marge de la casa d'apostes. Una victòria val 3 punts i un empat 1: la mitjana ponderada són els punts esperats. Les quotes canvien durant la temporada; no són un pronòstic fet a l'agost.</p>
+  <p><strong>Què no podem dir.</strong> Aquestes dades mostren relacions, no causes. No diuen que el valor de la plantilla faci guanyar punts ni per què un equip supera l'expectativa.</p>
+  <p><strong>Qui no hi surt.</strong> Només hi ha futbol masculí. No vam trobar dades equivalents de la Liga F: quotes, valors de mercat i públic de cada partit durant tants anys. Aquesta absència també és una dada.</p>
+  <p><strong>Les apostes poden crear addicció.</strong> Aquí les quotes són només una font de dades.</p>
+  <p><strong>Ús d'intel·ligència artificial.</strong> Aquest web s'ha fet amb l'ajuda de Claude Code. La declaració detallada s'entrega amb la pràctica.</p>
+</section>
+
+</main>
+</body>
+</html>

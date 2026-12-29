@@ -1,0 +1,6 @@
+# Dades originals i intermèdies: es descarreguen i es regeneren (vegeu el README)
+data/*
+!data/equivalencies_equips.csv
+
+__pycache__/
+.pytest_cache/
