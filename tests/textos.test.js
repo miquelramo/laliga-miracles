@@ -113,7 +113,7 @@ test("miracles: 280 equips, 21 amb +10, 48 %, 0,4 %, 25 i franja 17-33", () => {
     `que algun equip arribi a +${Math.floor(girona.dif)}?`, `${f(ref.prob_algun * 100)} %. Gairebé una de cada dues`,
     `només un ${f(ref.prob_girona * 100, 1)} %.`,
     `${b.p50} equips superen l'expectativa en 10 punts o més, gairebé sempre entre ${Math.floor(b.p2_5)} i ${Math.ceil(b.p97_5)}. A la realitat, ${supera.length}.`,
-    "Quants ho farien per atzar?", "L'atzar en faria una quantitat semblant.");
+    "Quants superarien l'expectativa per atzar?", "L'atzar en faria una quantitat semblant.");
   assert.ok(Number.isInteger(b.p2_5) && Number.isInteger(b.p97_5));
 });
 

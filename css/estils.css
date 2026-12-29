@@ -86,6 +86,8 @@ input[type="range"] { width: 100%; min-width: 0; height: 44px; margin: 0; accent
 
 /* Prediccions */
 .prediccio { max-width: 640px; margin: 48px auto; padding: 24px 16px; background: var(--panell); text-align: center; }
+/* En finestres baixes, el títol següent diu la resposta: no s'ha de veure alhora que la pregunta */
+@media (max-height: 619px) { [data-escena="favorit"] .prediccio { margin-bottom: 75vh; } }
 .prediccio .pregunta { display: block; font: 600 clamp(1.4rem, 3.5vw, 2rem)/1.2 var(--titular); }
 .aposta { display: block; font: 600 clamp(3rem, 14vw, 6rem)/1.1 var(--titular); }
 .botons { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 12px 0; }
