@@ -77,7 +77,7 @@ Com es llegeix: Un gràfic mostra quantes vegades valen més les tres plantilles
 
 Nota: Falta el valor de plantilla de l'Atlètic i del Vila-real del 2014-15. Per això aquell punt és buit: la dada és incompleta.
 
-### 6 · Quants ho farien per atzar? (`miracles`)
+### 6 · Quants superarien l'expectativa per atzar? (`miracles`)
 Marcador: Diferència · Equips amb +10 o més · A la simulació · Màxim
 Com es llegeix: Cada punt és un equip en una temporada: 280 en total. A la dreta, els que van fer més punts dels esperats; a l'esquerra, els que en van fer menys.
 - **El Girona, sol a l'extrem.** Cap altre equip no arriba a +20. En total, 21 equips van superar l'expectativa en 10 punts o més.
@@ -88,7 +88,7 @@ Resposta: **{prob_algun} %.** Gairebé una de cada dues vegades. Que sigui preci
 - **L'atzar en faria una quantitat semblant.** En una simulació típica, 25 equips superen l'expectativa en 10 punts o més, gairebé sempre entre 17 i 33. A la realitat, 21.
 
 Botó: «Simula 14 temporades més». Avís: Cada clic és un exemple nou, no canvia les xifres del text.
-Nota: Això no demostra que el Girona només tingués sort. Diu que les diferències que veiem són de la mida que l'atzar ja produiria. La simulació suposa que cada partit és independent i que les quotes encerten bé les probabilitats. L'escena següent mostra que això no es compleix del tot.
+Nota: Això no demostra que el Girona només tingués sort. Diu que les diferències que veiem són de la mida que l'atzar ja produiria. La simulació suposa que cada partit és independent i que les quotes encerten bé les probabilitats. L'escena següent suggereix que això no es compleix del tot.
 
 ### 7 · I l'any següent? (`seguent`)
 Marcador: Punts, any de la gesta · Punts, any següent · Esperats, any de la gesta · Esperats, any següent
